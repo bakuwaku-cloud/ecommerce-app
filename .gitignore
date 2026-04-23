@@ -1,0 +1,18 @@
+# vscode
+.vscode/
+
+# compiled output
+bin/
+
+# libraries (local jars)
+lib/
+
+# java compiled files
+*.class
+
+# optional: logs
+*.log
+
+# optional: system files
+.DS_Store
+Thumbs.dbho

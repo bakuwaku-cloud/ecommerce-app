@@ -1,0 +1,227 @@
+.nav-bar {
+	-fx-background-color: linear-gradient(to right, #2a1616, #1d1417);
+}
+
+.brand {
+	-fx-text-fill: white;
+	-fx-font-family: "Georgia";
+	-fx-font-size: 19px;
+}
+
+.nav-link {
+	-fx-text-fill: white;
+	-fx-font-family: "Georgia";
+	-fx-font-size: 15px;
+}
+
+.nav-link:hover {
+	-fx-underline: true;
+}
+
+.products-menu {
+	-fx-background-color: transparent;
+	-fx-padding: 0;
+}
+
+.products-menu .label {
+	-fx-text-fill: white;
+	-fx-font-family: "Georgia";
+	-fx-font-size: 15px;
+}
+
+.products-menu .arrow-button {
+	-fx-background-color: transparent;
+	-fx-padding: 0 0 0 2;
+}
+
+.products-menu .arrow {
+	-fx-background-color: white;
+	-fx-scale-x: 0.8;
+	-fx-scale-y: 0.8;
+}
+
+.context-menu {
+	-fx-background-color: #f4f1eb;
+	-fx-border-color: #d8d2c3;
+	-fx-border-width: 1;
+	-fx-background-radius: 4;
+	-fx-border-radius: 4;
+
+	/* subtle shadow */
+	-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0.2, 0, 3);
+}
+
+.menu-item {
+	-fx-padding: 0;
+}
+
+.menu-item .label {
+	-fx-text-fill: #3a2a23;
+	-fx-font-family: "Georgia";
+	-fx-font-size: 13px;
+	-fx-padding: 10 16 10 16;
+}
+
+.menu-item:focused {
+	-fx-background-color: #e6dfd0;
+}
+
+.menu-item:hover {
+	-fx-background-color: #e6dfd0;
+}
+
+.menu-item:not(:last-child) {
+	-fx-border-color: transparent transparent #e2dccb transparent;
+	-fx-border-width: 0 0 1 0;
+}
+
+.home-layout {
+	-fx-background-color: transparent;
+}
+
+.home-page {
+	-fx-background-color: #c7c1ab;
+}
+
+.home-image-panel {
+	-fx-background-color: #dddddd;
+}
+
+.hero-title {
+	-fx-text-fill: #8a604c;
+	-fx-font-family: "Georgia";
+	-fx-font-size: 20px;
+	-fx-font-weight: bold;
+}
+
+.hero-text {
+	-fx-text-fill: #f5f1e9;
+	-fx-font-family: "Georgia";
+	-fx-font-size: 12px;
+}
+
+.placeholder-text {
+	-fx-text-fill: black;
+	-fx-font-family: "Georgia";
+	-fx-font-size: 15px;
+}
+
+.icon-wrapper {
+	-fx-pref-width: 20px;
+	-fx-pref-height: 20px;
+	-fx-min-width: 20px;
+	-fx-min-height: 20px;
+	-fx-alignment: center;
+}
+
+.page-root {
+    -fx-background-color: #f6f4ef;
+}
+
+.page-title {
+    -fx-font-size: 22px;
+    -fx-font-family: "Georgia";
+    -fx-text-fill: #4b342d;
+}
+
+.shop-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.shop-scroll .viewport {
+    -fx-background-color: transparent;
+}
+
+.product-card {
+    -fx-background-color: white;
+    -fx-border-color: #ddd8ce;
+    -fx-border-width: 1;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-spacing: 8;
+}
+
+.card-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f2a28;
+}
+
+.card-desc {
+    -fx-font-size: 12px;
+    -fx-text-fill: #555555;
+}
+
+.card-price {
+    -fx-font-size: 14px;
+    -fx-text-fill: #8a604c;
+    -fx-font-weight: bold;
+}
+
+.cart-button {
+    -fx-background-color: #2a1616;
+    -fx-text-fill: white;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 12px;
+}
+
+.cart-button:hover {
+    -fx-background-color: #3a2020;
+}
+
+.user-label {
+    -fx-text-fill: #4b342d;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 14px;
+}
+
+.order-card {
+    -fx-background-color: white;
+    -fx-border-color: #d8d2c3;
+    -fx-border-width: 1;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-spacing: 8;
+}
+
+.order-heading {
+    -fx-text-fill: #4b342d;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.order-status {
+    -fx-text-fill: #8a604c;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.order-subheading {
+    -fx-text-fill: #4b342d;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.order-items-box {
+    -fx-background-color: #f8f5ef;
+    -fx-background-radius: 6;
+    -fx-padding: 10;
+    -fx-spacing: 4;
+}
+
+.order-item {
+    -fx-text-fill: #3f3a36;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 12px;
+}
+
+.order-total {
+    -fx-text-fill: #8a604c;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
